@@ -4,6 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mayuri Parkhe — Full-Stack Developer → AI Automation Engineer</title>
+<meta name="description" content="Freelance AI automation engineer and full-stack developer. I build AI WhatsApp and email assistants that reply to leads in seconds, book appointments and log every lead. n8n, Make.com, Zapier, Claude/GPT API, Twilio, Oracle Commerce Cloud. Works with clients worldwide.">
+<meta property="og:title" content="Mayuri Parkhe — AI Automation Engineer &amp; Full-Stack Developer">
+<meta property="og:description" content="AI WhatsApp and email assistants for small businesses and academies, plus 3.5 years of production e-commerce engineering for Dubai Duty Free.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Mayuri Parkhe","jobTitle":"AI Automation Engineer and Full-Stack Developer","email":"mailto:mayuripark@gmail.com","url":"https://mayuripark.github.io/mayuri-portfolio","sameAs":["https://linkedin.com/in/mayuri-parkhe26","https://github.com/mayuripark","https://mayuripark.gumroad.com"],"knowsAbout":["AI automation","n8n","Make.com","Zapier","WhatsApp automation","Claude API","Oracle Commerce Cloud","React","Node.js","Python"]}</script>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap');
 
@@ -90,7 +95,23 @@
   .contact-cta a.btn:hover{text-decoration:none;transform:translateY(-1px);}
   footer{text-align:center;padding:24px 0;color:var(--muted);font-family:'IBM Plex Mono',monospace;font-size:11.5px;}
 
+  /* OFFERS + PRODUCTS */
+  .nav-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;font-family:'IBM Plex Mono',monospace;font-size:12.5px;}
+  .nav-row a{color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px;}
+  .nav-row a:hover{color:var(--accent);text-decoration:none;border-color:var(--accent);}
+  .offer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;}
+  .offer{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;}
+  .offer.main{border-color:var(--accent-dim);background:linear-gradient(135deg,var(--surface),var(--surface-2));}
+  .offer .cat{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--gold);letter-spacing:.05em;margin-bottom:8px;text-transform:uppercase;}
+  .offer ul{margin:8px 0 14px;padding-left:18px;color:var(--muted);font-size:13.5px;line-height:1.75;}
+  .offer .btn-sm{margin-top:auto;display:inline-block;align-self:flex-start;border:1px solid var(--accent-dim);color:var(--accent);font-family:'IBM Plex Mono',monospace;font-size:12.5px;padding:8px 14px;border-radius:8px;}
+  .offer .btn-sm:hover{background:var(--accent);color:#08201C;text-decoration:none;}
+  .how{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:22px;}
+  .how div{background:var(--surface-2);border:1px solid var(--line);border-radius:10px;padding:14px;font-size:13.5px;color:var(--muted);}
+  .how b{display:block;font-family:'IBM Plex Mono',monospace;color:var(--text);font-size:13px;margin-bottom:4px;}
   @media (max-width:640px){
+    .pipeline{flex-wrap:wrap;gap:8px;}
+    .pipeline .wire{display:none;}
     .proj-card.featured{grid-column:span 1;}
     .testimonial-grid{grid-template-columns:1fr;}
     section{padding:44px 0;}
@@ -103,7 +124,8 @@
   <div class="eyebrow">Based between Germany &amp; India · Remote</div>
   <h1>Mayuri Parkhe</h1>
   <div class="tag">Full-Stack Developer → AI Automation Engineer</div>
-  <p class="lede">3.5 years building production e-commerce systems — 17+ live brand pages for Dubai Duty Free, Oracle Commerce Cloud storefronts, React/Node/Python across the stack. Now applying that same engineering rigor to AI-driven automation for small businesses and academies: funnels and workflows (Zapier, n8n, Make.com), lifecycle email (MailerLite), CRM sync (Close), WhatsApp/SMS (Twilio), and Claude/GPT API integration into real business processes. Works in English and German-language projects.</p>
+  <p class="lede"><strong>I build AI assistants that reply to your customers in seconds, book the appointment and log every lead.</strong> WhatsApp and email, connected to your sheet or CRM. Behind it: 3.5 years of production e-commerce engineering (17+ live brand pages for Dubai Duty Free, Oracle Commerce Cloud, React/Node/Python) and live automation work for an online academy: funnels and workflows (n8n, Make.com, Zapier), lifecycle email (MailerLite), CRM sync (Close), WhatsApp/SMS (Twilio) and Claude/GPT API integration. Works with clients worldwide, in English and German-language projects.</p>
+  <div class="nav-row"><a href="#services">What I build</a><a href="#products">Templates &amp; products</a><a href="#latest">Latest work</a><a href="#testimonials">Client feedback</a><a href="#experience">Experience</a></div>
   <div class="contact-row">
     <a href="mailto:mayuripark@gmail.com">✉ mayuripark@gmail.com</a>
     <a href="tel:+918450995536">📱 +91 8450995536</a>
@@ -120,6 +142,59 @@
 </div>
 
 <div class="wrap">
+<section id="services">
+  <div class="eyebrow">Services</div>
+  <h2>AI agents for small businesses and academies</h2>
+  <div class="offer-grid">
+    <div class="offer main">
+      <div class="cat">Done for you</div>
+      <h3>AI WhatsApp receptionist</h3>
+      <p class="muted" style="font-size:13.5px;">An assistant that answers enquiries on WhatsApp, collects service, day, time and name, confirms the booking and notifies you.</p>
+      <ul><li>Your services, prices and hours written into the prompt</li><li>Every lead logged to Google Sheets or your CRM</li><li>Owner alerts and day-before reminders</li><li>Hand-off to a human when it is unsure</li><li>Recorded walkthrough and a week of fixes</li></ul>
+      <a class="btn-sm" href="mailto:mayuripark@gmail.com?subject=AI%20WhatsApp%20receptionist">Ask about this →</a>
+    </div>
+    <div class="offer">
+      <div class="cat">Done for you</div>
+      <h3>Instant lead reply by email</h3>
+      <p class="muted" style="font-size:13.5px;">A website or ad form triggers a personal reply within seconds, so new enquiries never wait overnight.</p>
+      <ul><li>Reply written in your voice, with your booking link</li><li>Lead saved to a sheet, owner alerted</li><li>Built on n8n, Gmail and Claude or GPT</li></ul>
+      <a class="btn-sm" href="mailto:mayuripark@gmail.com?subject=Instant%20lead%20reply">Ask about this →</a>
+    </div>
+    <div class="offer">
+      <div class="cat">Custom</div>
+      <h3>Funnels, CRM and email automation</h3>
+      <p class="muted" style="font-size:13.5px;">Webinar and course funnels, lifecycle email and CRM sync, the same kind of pipeline running live for an online academy.</p>
+      <ul><li>Zapier, Make.com and n8n workflows</li><li>MailerLite, Close, Twilio, Google Sheets</li><li>Chatbot and voice bot work with Claude/GPT</li></ul>
+      <a class="btn-sm" href="mailto:mayuripark@gmail.com?subject=Automation%20project">Describe your project →</a>
+    </div>
+  </div>
+  <div class="how">
+    <div><b>1. Tell me the workflow</b>What enquiries you get and what a good reply looks like.</div>
+    <div><b>2. I build and connect it</b>Your accounts, your numbers, your data.</div>
+    <div><b>3. We test it together</b>Real messages from your phone before customers see it.</div>
+    <div><b>4. You own it</b>Files, prompts and a walkthrough video are yours.</div>
+  </div>
+</section>
+
+<section id="products">
+  <div class="eyebrow">Templates &amp; products</div>
+  <h2>Build it yourself with my templates</h2>
+  <div class="offer-grid">
+    <div class="offer">
+      <div class="cat">n8n templates · Gumroad</div>
+      <h3>AI Lead Reply Kit</h3>
+      <p class="muted" style="font-size:13.5px;">Two ready-to-import n8n workflows: a WhatsApp AI receptionist and an instant email lead reply. Both log leads to Google Sheets. For freelancers, agencies and owners comfortable with n8n.</p>
+      <a class="btn-sm" href="https://mayuripark.gumroad.com/l/acprkf" target="_blank" rel="noopener">View on Gumroad →</a>
+    </div>
+    <div class="offer">
+      <div class="cat">Store</div>
+      <h3>More on Gumroad</h3>
+      <p class="muted" style="font-size:13.5px;">Prompt packs and templates for AI receptionists and small-business automation, added as they are finished.</p>
+      <a class="btn-sm" href="https://mayuripark.gumroad.com" target="_blank" rel="noopener">Visit the store →</a>
+    </div>
+  </div>
+</section>
+
 <section id="automation">
   <div class="eyebrow">Flagship case</div>
   <h2>Automation in production, not a portfolio exercise</h2>
@@ -171,6 +246,12 @@
       <p>Custom PHP theme work, language switching, GDPR cookie consent, mobile fixes and Playwright visual-regression tests. Built and maintained for a styling client.</p>
     </div>
     <div class="proj-card featured">
+      <div class="cat">AI agent · Template</div>
+      <h3>AI receptionist and instant lead reply (n8n)</h3>
+      <p>Two reusable n8n workflows: a WhatsApp receptionist that books appointments and logs them to Google Sheets, and an instant email reply to new website or ad leads with an owner alert. Claude or GPT writes the replies from the business's own services, prices and hours, and hands off when unsure. Packaged as importable templates and as a done-for-you setup.</p>
+      <span class="tag-chip">n8n</span> <span class="tag-chip">Claude / GPT API</span> <span class="tag-chip">WhatsApp Cloud API</span> <span class="tag-chip">Gmail</span> <span class="tag-chip">Google Sheets</span>
+    </div>
+    <div class="proj-card featured">
       <div class="cat">AI agent · Prototype</div>
       <h3>Academy Concierge: WhatsApp enquiry assistant</h3>
       <p>A Python agent (Claude tool use) that answers prospects only from an academy's own course details, logs leads, books call slots and hands over to a human when unsure. Twilio WhatsApp webhook with signature checking, optional Close CRM and MailerLite sync, German-first configuration. Tested offline with 14 automated tests; live integrations are validated per client before use.</p>
@@ -217,6 +298,8 @@
         <li>Claude &amp; GPT API integration</li>
         <li>Prompt engineering for production content</li>
         <li>CRM automation (Close.com)</li>
+        <li>Chatbot and voice bot development (Claude in production)</li>
+        <li>WhatsApp Cloud API, Telegram bots, Gmail &amp; Google Sheets automation</li>
       </ul>
     </div>
     <div class="skill-card">
@@ -226,6 +309,7 @@
         <li>Node.js, Python (Django/Flask)</li>
         <li>RESTful APIs, OAuth2</li>
         <li>MySQL, PostgreSQL, MongoDB, Oracle DB</li>
+        <li>AWS, Docker, self-hosted n8n</li>
       </ul>
     </div>
     <div class="skill-card">
@@ -235,7 +319,7 @@
         <li>HubSpot integration</li>
         <li>Payment gateway integration</li>
         <li>Webflow</li>
-        <li>WordPress / PHP, GDPR cookie consent</li>
+        <li>WordPress / Elementor Pro, PHP, GDPR cookie consent</li>
         <li>Playwright visual-regression testing</li>
       </ul>
     </div>
@@ -285,6 +369,7 @@
       <ul>
         <li>Built the automation layer: MailerLite, Close.com, Make.com integrations streamlining content delivery and client communication</li>
         <li>Executed full platform migration FunnelSpot → Webflow</li>
+        <li>Packaged the same patterns into reusable AI receptionist and lead-reply workflows (n8n) for other small businesses</li>
         <li>Produced brand visual content using Claude, ChatGPT, Midjourney, Adobe Firefly with tailored prompt engineering</li>
       </ul>
     </div>
@@ -322,8 +407,8 @@
 
 <section class="contact-cta" style="border-bottom:none;">
   <div class="eyebrow">Get in touch</div>
-  <h2 style="margin-bottom:6px;">Open to freelance &amp; full-time — AI Automation, Full-Stack, and hybrid roles</h2>
-  <p class="muted">Remote or on-site · Based between Germany and India · available immediately</p>
+  <h2 style="margin-bottom:6px;">Want an AI assistant answering your leads? Or hiring for AI Automation or Full-Stack?</h2>
+  <p class="muted">Freelance clients worldwide · Remote or on-site · Based between Germany and India · available immediately</p>
   <a class="btn" href="mailto:mayuripark@gmail.com">Email me →</a>
 </section>
 </div>
